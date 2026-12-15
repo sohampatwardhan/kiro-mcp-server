@@ -79,6 +79,12 @@ npx skills add sohampatwardhan/kiro-mcp-server -g --skill kiro-orchestration
 npx skills add sohampatwardhan/kiro-mcp-server -g -a claude-code -a codex
 ```
 
+The CLI records the source, so one command keeps the skills current (Node.js 22.20 or later):
+
+```bash
+npx skills update -g
+```
+
 Each skill's `SKILL.md` carries a SemVer `metadata.version`, checked in CI by `scripts/check-skill-versions.mjs`, and CI installs the skills from the checkout into a throwaway `HOME` to test this exact path.
 
 ## Environment variables
